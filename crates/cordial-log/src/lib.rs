@@ -297,3 +297,4 @@ mod tests {
         assert!(EnvFilter::try_new(DEFAULT_FILTER).is_ok());
     }
 }
+
